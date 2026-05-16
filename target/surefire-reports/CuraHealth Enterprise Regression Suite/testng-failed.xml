@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="1" name="Failed suite [CuraHealth Enterprise Regression Suite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="listeners.TestListener"/>
+  </listeners>
+  <test thread-count="1" name="CuraHealth Functional Tests(failed)" verbose="0">
+    <classes>
+      <class name="tests.AuthTests">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="afterClass"/>
+          <include name="beforeSuite"/>
+          <include name="afterSuite"/>
+          <include name="intentionalFailureForScreenshotAndReportValidation" invocation-numbers="0"/>
+          <include name="beforeClass"/>
+        </methods>
+      </class> <!-- tests.AuthTests -->
+    </classes>
+  </test> <!-- CuraHealth Functional Tests(failed) -->
+</suite> <!-- Failed suite [CuraHealth Enterprise Regression Suite] -->

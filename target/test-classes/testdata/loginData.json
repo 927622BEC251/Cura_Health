@@ -1,0 +1,8 @@
+[
+  {
+    "scenario": "invalidUser",
+    "username": "wrong.user",
+    "password": "bad.password",
+    "expected": "Login failed! Please ensure the username and password are valid."
+  }
+]

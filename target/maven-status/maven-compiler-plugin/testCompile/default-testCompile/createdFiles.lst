@@ -1,0 +1,8 @@
+tests\FormValidationTests.class
+tests\HistoryTests.class
+tests\TestSupport.class
+tests\ProfileTests.class
+dataproviders\AppointmentDataProvider.class
+dataproviders\LoginDataProvider.class
+tests\AuthTests.class
+tests\AppointmentTests.class

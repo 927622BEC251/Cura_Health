@@ -1,0 +1,481 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="20" passed="19" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-05-16T08:48:27 IST" name="CuraHealth Enterprise Regression Suite" finished-at="2026-05-16T08:50:33 IST" duration-ms="126338">
+    <groups>
+    </groups>
+    <test started-at="2026-05-16T08:48:27 IST" name="CuraHealth Functional Tests" finished-at="2026-05-16T08:50:33 IST" duration-ms="126338">
+      <class name="tests.FormValidationTests">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:08 IST" name="setUp" finished-at="2026-05-16T08:50:12 IST" duration-ms="4223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:08 IST" name="beforeClass" finished-at="2026-05-16T08:50:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method signature="bookingWithoutDateKeepsUserOnAppointmentPage()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:12 IST" name="bookingWithoutDateKeepsUserOnAppointmentPage" finished-at="2026-05-16T08:50:14 IST" duration-ms="1877" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookingWithoutDateKeepsUserOnAppointmentPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:14 IST" name="tearDown" finished-at="2026-05-16T08:50:14 IST" duration-ms="130" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:14 IST" name="setUp" finished-at="2026-05-16T08:50:18 IST" duration-ms="4362" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="boundaryOneCharacterCommentIsAccepted()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:18 IST" name="boundaryOneCharacterCommentIsAccepted" finished-at="2026-05-16T08:50:20 IST" duration-ms="2022" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- boundaryOneCharacterCommentIsAccepted -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:20 IST" name="tearDown" finished-at="2026-05-16T08:50:20 IST" duration-ms="142" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:20 IST" name="setUp" finished-at="2026-05-16T08:50:25 IST" duration-ms="4560" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="loginWithBlankPasswordShowsErrorMessage()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:25 IST" name="loginWithBlankPasswordShowsErrorMessage" finished-at="2026-05-16T08:50:26 IST" duration-ms="1536" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginWithBlankPasswordShowsErrorMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:26 IST" name="tearDown" finished-at="2026-05-16T08:50:26 IST" duration-ms="111" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:26 IST" name="setUp" finished-at="2026-05-16T08:50:31 IST" duration-ms="4155" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="longCommentIsNotTruncatedOnConfirmation()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:31 IST" name="longCommentIsNotTruncatedOnConfirmation" finished-at="2026-05-16T08:50:33 IST" duration-ms="2203" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- longCommentIsNotTruncatedOnConfirmation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:33 IST" name="tearDown" finished-at="2026-05-16T08:50:33 IST" duration-ms="148" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.FormValidationTests@3932c79a]" started-at="2026-05-16T08:50:33 IST" name="afterClass" finished-at="2026-05-16T08:50:33 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- tests.FormValidationTests -->
+      <class name="tests.AppointmentTests">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:48:58 IST" name="beforeClass" finished-at="2026-05-16T08:48:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:48:58 IST" name="setUp" finished-at="2026-05-16T08:49:02 IST" duration-ms="3946" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="admissionCheckboxIsReflectedOnConfirmation(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:02 IST" name="admissionCheckboxIsReflectedOnConfirmation" data-provider="admissionAppointment" finished-at="2026-05-16T08:49:04 IST" duration-ms="2564" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Tokyo CURA Healthcare Center]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Medicaid]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[true]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[5]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Admission request for observation and follow-up.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- admissionCheckboxIsReflectedOnConfirmation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:04 IST" name="tearDown" finished-at="2026-05-16T08:49:04 IST" duration-ms="135" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:04 IST" name="setUp" finished-at="2026-05-16T08:49:08 IST" duration-ms="3965" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="bookAppointmentShowsCorrectFacilityAndDate(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:08 IST" name="bookAppointmentShowsCorrectFacilityAndDate" data-provider="primaryAppointment" finished-at="2026-05-16T08:49:10 IST" duration-ms="2065" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Hongkong CURA Healthcare Center]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Medicare]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[3]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Routine appointment booked through automation.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- bookAppointmentShowsCorrectFacilityAndDate -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:10 IST" name="tearDown" finished-at="2026-05-16T08:49:10 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:10 IST" name="setUp" finished-at="2026-05-16T08:49:14 IST" duration-ms="3828" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="facilitySelectionUpdatesDropdownValue(java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:14 IST" name="facilitySelectionUpdatesDropdownValue" data-provider="alternateAppointment" finished-at="2026-05-16T08:49:16 IST" duration-ms="1729" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Seoul CURA Healthcare Center]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[None]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[false]]>
+              </value>
+            </param>
+            <param index="3">
+              <value>
+                <![CDATA[8]]>
+              </value>
+            </param>
+            <param index="4">
+              <value>
+                <![CDATA[Second opinion consultation.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- facilitySelectionUpdatesDropdownValue -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:16 IST" name="tearDown" finished-at="2026-05-16T08:49:16 IST" duration-ms="123" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:16 IST" name="setUp" finished-at="2026-05-16T08:49:21 IST" duration-ms="5310" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="specialCharactersInCommentAppearOnConfirmation()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:21 IST" name="specialCharactersInCommentAppearOnConfirmation" finished-at="2026-05-16T08:49:24 IST" duration-ms="2161" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- specialCharactersInCommentAppearOnConfirmation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:24 IST" name="tearDown" finished-at="2026-05-16T08:49:24 IST" duration-ms="134" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:24 IST" name="setUp" finished-at="2026-05-16T08:49:29 IST" duration-ms="5093" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="visitDateFieldAcceptsFutureDate()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:29 IST" name="visitDateFieldAcceptsFutureDate" finished-at="2026-05-16T08:49:31 IST" duration-ms="1817" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- visitDateFieldAcceptsFutureDate -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:31 IST" name="tearDown" finished-at="2026-05-16T08:49:31 IST" duration-ms="126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.AppointmentTests@16150369]" started-at="2026-05-16T08:49:31 IST" name="afterClass" finished-at="2026-05-16T08:49:31 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- tests.AppointmentTests -->
+      <class name="tests.AuthTests">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:26 IST" name="beforeSuite" finished-at="2026-05-16T08:48:27 IST" duration-ms="417" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:27 IST" name="beforeClass" finished-at="2026-05-16T08:48:27 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:27 IST" name="setUp" finished-at="2026-05-16T08:48:32 IST" duration-ms="4871" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="emptyLoginShowsValidationError()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:32 IST" name="emptyLoginShowsValidationError" finished-at="2026-05-16T08:48:34 IST" duration-ms="1941" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- emptyLoginShowsValidationError -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:34 IST" name="tearDown" finished-at="2026-05-16T08:48:34 IST" duration-ms="177" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:34 IST" name="setUp" finished-at="2026-05-16T08:48:37 IST" duration-ms="3648" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="intentionalFailureForScreenshotAndReportValidation(java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:37 IST" name="intentionalFailureForScreenshotAndReportValidation" data-provider="invalidLoginData" finished-at="2026-05-16T08:48:39 IST" duration-ms="1757" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong.user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bad.password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Login failed! Please ensure the username and password are valid.]]>
+              </value>
+            </param>
+          </params>
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[Intentional failure: the demo app does not lock accounts, so this validates failure screenshots and report evidence. expected [Account locked after invalid login attempts.] but found [Login failed! Please ensure the username and password are valid.]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: Intentional failure: the demo app does not lock accounts, so this validates failure screenshots and report evidence. expected [Account locked after invalid login attempts.] but found [Login failed! Please ensure the username and password are valid.]
+at org.testng.Assert.fail(Assert.java:111)
+at org.testng.Assert.failNotEquals(Assert.java:1578)
+at org.testng.Assert.assertEqualsImpl(Assert.java:150)
+at org.testng.Assert.assertEquals(Assert.java:132)
+at org.testng.Assert.assertEquals(Assert.java:656)
+at tests.AuthTests.intentionalFailureForScreenshotAndReportValidation(AuthTests.java:44)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:739)
+at org.testng.TestRunner.run(TestRunner.java:614)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- intentionalFailureForScreenshotAndReportValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:39 IST" name="tearDown" finished-at="2026-05-16T08:48:39 IST" duration-ms="141" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:39 IST" name="setUp" finished-at="2026-05-16T08:48:44 IST" duration-ms="4712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="invalidLoginShowsErrorMessage(java.lang.Object,java.lang.Object,java.lang.Object)[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:44 IST" name="invalidLoginShowsErrorMessage" data-provider="invalidLoginData" finished-at="2026-05-16T08:48:46 IST" duration-ms="1480" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[wrong.user]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[bad.password]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Login failed! Please ensure the username and password are valid.]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLoginShowsErrorMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:46 IST" name="tearDown" finished-at="2026-05-16T08:48:46 IST" duration-ms="117" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:46 IST" name="setUp" finished-at="2026-05-16T08:48:49 IST" duration-ms="3538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="logoutReturnsUserToHomePage()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:49 IST" name="logoutReturnsUserToHomePage" finished-at="2026-05-16T08:48:52 IST" duration-ms="2707" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutReturnsUserToHomePage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:52 IST" name="tearDown" finished-at="2026-05-16T08:48:52 IST" duration-ms="159" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:52 IST" name="setUp" finished-at="2026-05-16T08:48:56 IST" duration-ms="3777" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validLoginOpensAppointmentPage(java.lang.String,java.lang.String)[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:56 IST" name="validLoginOpensAppointmentPage" data-provider="validLoginData" finished-at="2026-05-16T08:48:58 IST" duration-ms="1553" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[John Doe]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[ThisIsNotAPassword]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validLoginOpensAppointmentPage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:58 IST" name="tearDown" finished-at="2026-05-16T08:48:58 IST" duration-ms="125" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:48:58 IST" name="afterClass" finished-at="2026-05-16T08:48:58 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:tests.AuthTests@1a4927d6]" started-at="2026-05-16T08:50:33 IST" name="afterSuite" finished-at="2026-05-16T08:50:33 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- tests.AuthTests -->
+      <class name="tests.ProfileTests">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:49:56 IST" name="beforeClass" finished-at="2026-05-16T08:49:56 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:49:56 IST" name="setUp" finished-at="2026-05-16T08:50:00 IST" duration-ms="3846" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="profilePageLoadsAfterLogin()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:50:00 IST" name="profilePageLoadsAfterLogin" finished-at="2026-05-16T08:50:02 IST" duration-ms="1538" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profilePageLoadsAfterLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:50:02 IST" name="tearDown" finished-at="2026-05-16T08:50:02 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:50:02 IST" name="setUp" finished-at="2026-05-16T08:50:05 IST" duration-ms="3730" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="profileShowsUnderConstructionMessage()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:50:05 IST" name="profileShowsUnderConstructionMessage" finished-at="2026-05-16T08:50:07 IST" duration-ms="1969" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- profileShowsUnderConstructionMessage -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:50:07 IST" name="tearDown" finished-at="2026-05-16T08:50:08 IST" duration-ms="145" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.ProfileTests@624ea235]" started-at="2026-05-16T08:50:08 IST" name="afterClass" finished-at="2026-05-16T08:50:08 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- tests.ProfileTests -->
+      <class name="tests.HistoryTests">
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:31 IST" name="beforeClass" finished-at="2026-05-16T08:49:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:31 IST" name="setUp" finished-at="2026-05-16T08:49:35 IST" duration-ms="4290" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="historyPageLoadsAfterLogin()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:35 IST" name="historyPageLoadsAfterLogin" finished-at="2026-05-16T08:49:37 IST" duration-ms="1993" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- historyPageLoadsAfterLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:37 IST" name="tearDown" finished-at="2026-05-16T08:49:37 IST" duration-ms="182" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:37 IST" name="setUp" finished-at="2026-05-16T08:49:41 IST" duration-ms="3664" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="historyShowsEmptyMessageBeforeBooking()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:41 IST" name="historyShowsEmptyMessageBeforeBooking" finished-at="2026-05-16T08:49:42 IST" duration-ms="1411" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- historyShowsEmptyMessageBeforeBooking -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:42 IST" name="tearDown" finished-at="2026-05-16T08:49:42 IST" duration-ms="136" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:42 IST" name="setUp" finished-at="2026-05-16T08:49:47 IST" duration-ms="4272" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="multipleBookedAppointmentsAppearInHistory()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:47 IST" name="multipleBookedAppointmentsAppearInHistory" finished-at="2026-05-16T08:49:49 IST" duration-ms="2353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multipleBookedAppointmentsAppearInHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:49 IST" name="tearDown" finished-at="2026-05-16T08:49:49 IST" duration-ms="133" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:49 IST" name="setUp" finished-at="2026-05-16T08:49:53 IST" duration-ms="4212" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="recentlyBookedAppointmentAppearsInHistory()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:53 IST" name="recentlyBookedAppointmentAppearsInHistory" finished-at="2026-05-16T08:49:56 IST" duration-ms="2604" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- recentlyBookedAppointmentAppearsInHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:56 IST" name="tearDown" finished-at="2026-05-16T08:49:56 IST" duration-ms="124" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:tests.HistoryTests@6b09fb41]" started-at="2026-05-16T08:49:56 IST" name="afterClass" finished-at="2026-05-16T08:49:56 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+      </class> <!-- tests.HistoryTests -->
+    </test> <!-- CuraHealth Functional Tests -->
+  </suite> <!-- CuraHealth Enterprise Regression Suite -->
+</testng-results>

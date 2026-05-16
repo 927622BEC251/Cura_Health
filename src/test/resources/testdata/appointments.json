@@ -1,0 +1,23 @@
+[
+  {
+    "facility": "Hongkong CURA Healthcare Center",
+    "program": "Medicare",
+    "admission": false,
+    "daysFromToday": 3,
+    "comment": "Routine appointment booked through automation."
+  },
+  {
+    "facility": "Tokyo CURA Healthcare Center",
+    "program": "Medicaid",
+    "admission": true,
+    "daysFromToday": 5,
+    "comment": "Admission request for observation and follow-up."
+  },
+  {
+    "facility": "Seoul CURA Healthcare Center",
+    "program": "None",
+    "admission": false,
+    "daysFromToday": 8,
+    "comment": "Second opinion consultation."
+  }
+]
